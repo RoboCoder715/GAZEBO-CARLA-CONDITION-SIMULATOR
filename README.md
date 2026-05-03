@@ -1,6 +1,6 @@
 # Simulation Validation Dashboard
 
-**Group Members:** Anshul Kataria | Yuvraj Sehgal | Anant Bedi  
+
 **Dataset:** CARLA / Gazebo Simulator  
 **Model:** Linear Regression (R² = 0.9598)
 
